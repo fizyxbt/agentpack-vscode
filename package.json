@@ -1,0 +1,46 @@
+{
+  "name": "agentpack-vscode",
+  "displayName": "Agentpack",
+  "description": "Local AI coding-agent workflow commands for VS Code and Cursor.",
+  "version": "0.1.0",
+  "publisher": "agentpack",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fizyxbt/agentpack-vscode"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:agentpack.preflight",
+    "onCommand:agentpack.budget",
+    "onCommand:agentpack.route"
+  ],
+  "main": "./src/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "agentpack.preflight",
+        "title": "Agentpack: Preflight Workspace"
+      },
+      {
+        "command": "agentpack.budget",
+        "title": "Agentpack: Context Budget"
+      },
+      {
+        "command": "agentpack.route",
+        "title": "Agentpack: Route Task File"
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node test/run-tests.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
+

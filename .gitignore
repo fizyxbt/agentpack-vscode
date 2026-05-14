@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+coverage/
+.env
+.env.*
+logs/
+*.log
+.DS_Store
+.idea/
+.vscode-test/
+.vscode/
+*.vsix
+*.bak
+*.backup
+*~
+
